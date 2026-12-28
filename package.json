@@ -9,6 +9,29 @@
   "exports": {
     ".": "./src/auditor.js"
   },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "tailwindcss",
+    "rtl",
+    "i18n",
+    "persian",
+    "arabic",
+    "hebrew",
+    "cli",
+    "logical-properties"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ariaesm/tailwind-rtl-audit.git"
+  },
+  "homepage": "https://github.com/ariaesm/tailwind-rtl-audit#readme",
+  "bugs": {
+    "url": "https://github.com/ariaesm/tailwind-rtl-audit/issues"
+  },
   "scripts": {
     "test": "node --test tests/*.test.js",
     "start": "node ./src/cli.js"
