@@ -1,0 +1,21 @@
+{
+  "name": "tailwind-rtl-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to detect and auto-fix physical Tailwind CSS classes to RTL-safe logical equivalents.",
+  "type": "module",
+  "bin": {
+    "tailwind-rtl-audit": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/auditor.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node ./src/cli.js"
+  },
+  "license": "MIT",
+  "author": "Aria Esmaeilzadeh",
+  "engines": {
+    "node": ">=18"
+  }
+}
